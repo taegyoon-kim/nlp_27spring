@@ -28,7 +28,7 @@ Basic programming skills in Python and familiarity with quantitative analysis ar
 
 Students will engage with articles, supplemented by the following textbooks (sections provided weekly):
 
-- **[JM]** Jurafsky, D. & Martin, J.H. *Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition*. [Link](https://web.stanford.edu/~jurafsky/slp3/)
+- **[JM]** Jurafsky, D. & Martin, J.H. *Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition*. [Link](https://web.stanford.edu/~jurafsky/slp3/) (chapter and section numbers below follow the August 19, 2026 draft)
 
 - **[AG]** Alammar, J. & Grootendorst, M. (2024). *Hands-On Large Language Models: Language Understanding and Generation*. [Link](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)
   
@@ -126,7 +126,7 @@ The weekly schedule may be modified as needed to align with the course's overall
 - Required reading
   - [GRS] Sections 3.1 and 3.2 in Chp. 3 "Principles of Selection and Representation." 
   - [GRS] Chp. 4 "Selecting Documents."
-  - [JM] Sections 2.1 and 2.2 in Chp. 2 "Regular Expressions, Text Normalization, Edit Distance"
+  - [JM] Sections 2.1 and 2.6 in Chp. 2 "Words and Tokens"
   - [AG] pp. 37-56 in Chp. 2 "Tokens and Embeddings"
 
 ### Week 3 (Mar 16): Representing and Comparing Texts
@@ -136,13 +136,13 @@ The weekly schedule may be modified as needed to align with the course's overall
   - ✝ Denny, M.J. and Spirling, A., 2018. Text preprocessing for unsupervised learning: Why it matters, when it misleads, and what to do about it. Political Analysis, 26(2), pp.168-189.
 - Recommended reading
   - [GRS] Sections 3.3 and 3.4 in Chp. 3 "Principles of Selection and Representation." 
-  - [JM] Section 2.4 in Chp. 2 "Regular Expressions, Text Normalization, Edit Distance"
+  - [JM] Sections 2.4, 2.7, and 2.8 in Chp. 2 "Words and Tokens"
   - Christopher, D., Raghavan, P. and Schütze, H., 2008. Scoring term weighting and the vector space model. Introduction to information retrieval, 100, pp.2-4.
 
 ### Week 4 (Mar 23): Word Embeddings
 - Required reading
   - [GRS] Chp. 8 "Distributed Representations of Words"
-  - [JM] Chp. 6 "Vector Semantics and Embeddings"
+  - [JM] Chp. 5 "Embeddings"
   - [AG] pp. 57-71 in Chp. 2 "Tokens and Embeddings"
   - Rodriguez, P.L. and Spirling, A., 2022. Word embeddings: What works, what doesn’t, and how to tell the difference for applied research. The Journal of Politics, 84(1), pp.101-115.
   - Garten, J., Hoover, J., Johnson, K.M., Boghrati, R., Iskiwitch, C. and Dehghani, M., 2018. Dictionaries and distributions: Combining expert knowledge and large scale textual data content analysis: Distributed dictionary representation. Behavior research methods, 50, pp.344-361.
@@ -176,13 +176,13 @@ The weekly schedule may be modified as needed to align with the course's overall
 
 ### Week 7 (Apr 13): Supervised Learning Methods II
 - Required reading
-  - [JM] Chp. 5 "Logistic Regression"
+  - [JM] Chp. 4 "Logistic Regression and Text Classification"
   - Barberá, P., Boydstun, A.E., Linn, S., McMahon, R. and Nagler, J., 2021. Automated text classification of news articles: A practical guide. Political Analysis, 29(1), pp.19-42.
   - Miller, B., Linder, F., & Mebane Jr, W. R. (2020). Active learning approaches for labeling text: review and assessment of the performance of active learning approaches. Political Analysis, 28(4), 532-551.
   - ✝ Bestvater, S.E. and Monroe, B.L., 2023. Sentiment is not stance: Target-aware opinion classification for political text analysis. Political Analysis, 31(2), pp.235-256.
 - Recommended reading
-  - [JM] Chp. 4 "Naive Bayes and Sentiment Classification"
-  - [JM] Sections 7.1-7.4 and 7.6 in Chp. 7 "Neural Networks and Neural Language Models"
+  - [JM] Appendix B "Naive Bayes Classification"
+  - [JM] Sections 6.1-6.4 and 6.6 in Chp. 6 "Neural Networks"
   - Arnold, C., Biedebach, L., Küpfer, A. and Neunhoeffer, M., 2023. The role of hyperparameters in machine learning models and how to tune them. Political Science Research and Methods, pp.1-8.
 
 ### Week 8 (Apr 20): Mid-term Break
@@ -204,15 +204,15 @@ The weekly schedule may be modified as needed to align with the course's overall
   - Grootendorst, M., 2022. BERTopic: Neural topic modeling with a class-based TF-IDF procedure. arXiv preprint arXiv:2203.05794.
   - ✝ Falkenberg, M., Galeazzi, A., Torricelli, M., Di Marco, N., Larosa, F., Sas, M., Mekacher, A., Pearce, W., Zollo, F., Quattrociocchi, W. and Baronchelli, A., 2022. Growing polarization around climate change on social media. Nature Climate Change, 12(12), pp.1114-1121.
 - Recommended reading
-  - [JM] Sections 7.1-7.4 and 7.6 in Chp. 7 "Neural Networks and Neural Language Models"
-  - [JM] Chp. 9 "RNNs and LSTMs"
-  - [JM] Chp. 10 "Transformers and Pretrained Language Models"
+  - [JM] Sections 6.1-6.4 and 6.6 in Chp. 6 "Neural Networks"
+  - [JM] Chp. 14 "RNNs and LSTMs"
+  - [JM] Chp. 7 "Transformers and Pretraining"
   - Rogers, A., Kovaleva, O. and Rumshisky, A., 2021. A primer in BERTology: What we know about how BERT works. Transactions of the Association for Computational Linguistics, 8, pp.842-866.
 
 ### Week 12 (May 18): Representation Models II
 - Required reading
   - [AG] Chp. 11 "Fine-tuning Representation Models for Classification"
-  - [JM] Chp. 11 "Masked Language Models"
+  - [JM] Chp. 9 "Masked Language Models"
   - ✝ Card, D., Chang, S., Becker, C., Mendelsohn, J., Voigt, R., Boustan, L., Abramitzky, R. and Jurafsky, D., 2022. Computational analysis of 140 years of US political speeches reveals more positive but increasingly polarized framing of immigration. Proceedings of the National Academy of Sciences, 119(31), p.e2120510119.
 - Recommended reading
   - Wang, Y. (2024). On finetuning large language models. Political Analysis, 32(3), 379-383.
